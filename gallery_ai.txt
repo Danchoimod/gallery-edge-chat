@@ -1,0 +1,24 @@
+curl http://192.168.1.202:8080/health
+curl http://192.168.1.202:8080/models
+
+Invoke-RestMethod -Uri http://192.168.1.202:8080/chat -Method Post -ContentType "application/json" -Body '{"prompt": "Xin chào, bạn là ai?", "modelName": "Gemma-4-E4B-it"}'
+
+StatusCode        : 200
+StatusDescription : OK
+Content           : {"reply":"Xin chào! Tôi là một mô hình ngôn ngữ lớn, được huấn luyện bởi Google.\n\nBạn muốn tôi
+                    giúp gì cho bạn hôm nay? 😊"}
+RawContent        : HTTP/1.1 200 OK
+                    Access-Control-Allow-Origin: *
+                    Access-Control-Allow-Methods: GET, POST, OPTIONS
+                    Access-Control-Allow-Headers: Content-Type
+                    Connection: close
+                    Content-Length: 160
+                    Content-Type: app...
+Forms             : {}
+Headers           : {[Access-Control-Allow-Origin, *], [Access-Control-Allow-Methods, GET, POST, OPTIONS],
+                    [Access-Control-Allow-Headers, Content-Type], [Connection, close]...}
+Images            : {}
+InputFields       : {}
+Links             : {}
+ParsedHtml        : System.__ComObject
+RawContentLength  : 160
